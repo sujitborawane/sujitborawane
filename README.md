@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Hi, I'm Sujit
 
-<!--
-**sujitborawane/sujitborawane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student | 📊 Aspiring Data Analyst  
+💡 Learning Data Analytics step by step  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+- Python
+- SQL
+- Excel
+- Power BI
+
+---
+
+## 🚀 Projects
+- Sales Analysis
+- Customer Segmentation
+- Vendor Performance Dashboard
+
+---
+
+## 🎯 Goal
+Become a Professional Data Analyst 🚀## Hi there 👋
